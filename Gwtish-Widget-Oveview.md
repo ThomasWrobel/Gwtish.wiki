@@ -1,6 +1,6 @@
 **Notes (July 2017):**
 
-**This project has been split of into a separate one called GWTish.**
+**This project has been split from MeshExplorer into a separate one called GWTish.**
 Its been _vastly _updated with fixs and functionality, so the doc above is a bit outdated. 
 Of particular note is a zindex style ordering allowing widgets to be close together, more text style options, and even css-like animations 
 
