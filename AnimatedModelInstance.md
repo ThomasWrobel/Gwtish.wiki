@@ -9,7 +9,7 @@ You should probably also look at the PosRotScale class, which simply stores posi
 
 ***
 
-### Selective method details copied from jardoc:
+### Selective method details copied from javadoc:
 
 **void attachThis(IsAnimatableModelInstance objectToAttach, PosRotScale displacement)**
 
@@ -43,20 +43,12 @@ Note; Gets the center position of the bounding box if it was unscaled, you need 
 **Vector3 getCenterOfBoundingBoxScaled()**
 Note; Gets the center position of the bounding box if it was scaled but not positioned, you need to multiply by the position to get the center on the stage
  
-**Vector3 getCenterOnStage()** 
-= getCenterOfBoundingBox() * position matrix
- 
-**float getHeight()** 
-returns unscaled total height, based on a bounding box
-
-
 **getName()** 
 To help debugging you can optionally give objects a name
  
 **IsAnimatableModelInstance getParentObject()** 
 If this object has a parent, what is it?
    
-boolean hasAttachment(AnimatableModelInstance object)  
 **void hide()**
 hides it by removing it from the render lists
  
@@ -69,35 +61,26 @@ There should be a internal boolean to determine if this object "should be" visib
  Thus normally when deliberately hiding/showing a object you also want to set the local visiblity variable.
  
  
-boolean isVisible() 
+**boolean isVisible()** 
 Determains if this object is visible or not.
  
-void lookAt(IsAnimatableModelInstance target) 
+**void lookAt(IsAnimatableModelInstance target)** 
 Sets this model to "lookat" the target models vector3 location by aligning this models xAxis(1,0,0) to point at the target
  
-void lookAt(IsAnimatableModelInstance target, com.badlogic.gdx.math.Vector3 Axis) 
+**void lookAt(IsAnimatableModelInstance target, com.badlogic.gdx.math.Vector3 Axis)** 
 Sets this model to lookat the target models vector3 location
  
-void lookAt(com.badlogic.gdx.math.Vector3 target, com.badlogic.gdx.math.Vector3 Axis) 
+**void lookAt(Vector3 target, Vector3 Axis)** 
 Sets this model to lookat the target vector3 location
  
-com.badlogic.gdx.math.Vector3 rayHits(com.badlogic.gdx.math.collision.Ray ray) 
+**Vector3 rayHits(com.badlogic.gdx.math.collision.Ray ray)** 
 Defaults to intersectRayBounds against bounding box, but you can override for more precision if needed.
  
-void removeAttachment(IsAnimatableModelInstance objectToRemove)  
-void setAsHitable(boolean hitable) 
+**void setAsHitable(boolean hitable)** 
 Adds it to the hitable list.
  
-void setAsOverlay(boolean status)  
-void setInheritedPosition(boolean inheritedPosition)  
-void setInheritedRotation(boolean inheritedRotation)  
-void setInheritedScale(boolean inheritedScale)  
-void setInheritedVisibility(boolean inheritVisibility) 
+**void setInheritedVisibility(boolean inheritVisibility)** 
 sets the visibility to be inherited from any parent object.
- 
-void setLastHitsRange(float range)  
-void setParentObject(IsAnimatableModelInstance parentObject) 
-Sets the parent object removing it from any existing parent first.
  
 void setToPosition(com.badlogic.gdx.math.Vector3 vector3) 
 Convince to quickly set the position.
@@ -123,9 +106,6 @@ There should be a internal boolean to determine if this object "should be" visib
 void sycnTransform() 
 should be called after ANY set of change to its transState before it will be reflected in the model visually
  
-void updateAtachment(IsAnimatableModelInstance object, PosRotScale displacement)  
-void wasResized() 
-should not really need to be public only temp while testing things to ensure it isn't the bounding box being inaccurate 
 
 
  
