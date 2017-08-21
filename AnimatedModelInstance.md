@@ -1,26 +1,26 @@
-## AnimatedModelInstance
-
+An extension of ModelInstance.
 Aside from easily animating position,rotation and scale, this class also adds "lookAt" abilities, positioning objects relative to eachother, and showing/hiding them by automatically adding/removing them from the render list in model management.
 It also enables optional interaction on objects.
 
-@author Tom on the excellent and helpful advice of Xoppa
+_@author Tom on the excellent and helpful advice of Xoppa_
 
 All widgets in GWTish ultimately extend this, but its also a useful to use for any dynamic objects in your scene.
+You should probably also look at the PosRotScale class, which simply stores position,rotation and scale separately rather then using a Matrix.
 
 ***
 
 ### Selective method details copied from jardoc:
 
-void attachThis(IsAnimatableModelInstance objectToAttach, PosRotScale displacement) 
+**void attachThis(IsAnimatableModelInstance objectToAttach, PosRotScale displacement) **
 Lets you stick one object to another.
  
-Set<IsAnimatableModelInstance> getAllAttachments() 
+**Set<IsAnimatableModelInstance> getAllAttachments() **
 gets all attachments and child attachments
  
-Quaternion getAngleTo(IsAnimatableModelInstance target) 
+**Quaternion getAngleTo(IsAnimatableModelInstance target) **
 Method to find the axis-angle between this AnimatableModelInstances and another relative to the xAxis (1,0,0)
  
-Quaternion getAngleTo(IsAnimatableModelInstance target, com.badlogic.gdx.math.Vector3 Axis) 
+**Quaternion getAngleTo(IsAnimatableModelInstance target, com.badlogic.gdx.math.Vector3 Axis) **
 Method to find the axis-angle between this AnimatableModelInstances and another relative to the xAxis.
  
 Quaternion getAngleTo(com.badlogic.gdx.math.Vector3 target, com.badlogic.gdx.math.Vector3 Axis)  
