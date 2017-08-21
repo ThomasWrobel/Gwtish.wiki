@@ -1,5 +1,5 @@
 # Gwtish
-A 3d ui,style and interaction library for libgdx
+A 3d ui,style and interaction library for [libgdx](https://libgdx.badlogicgames.com/)
 Makes it easy to add streetsigns, readable newspapers or even interactive computer terminals to your game.
 
 ## **Whos it for?**
