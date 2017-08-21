@@ -11,7 +11,8 @@ You should probably also look at the PosRotScale class, which simply stores posi
 
 ### Selective method details copied from jardoc:
 
-**void attachThis(IsAnimatableModelInstance objectToAttach, PosRotScale displacement) **
+**void attachThis(IsAnimatableModelInstance objectToAttach, PosRotScale displacement)**
+
 Lets you stick one object to another.
  
 **Set<IsAnimatableModelInstance> getAllAttachments() **
