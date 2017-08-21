@@ -4,9 +4,10 @@ Makes it easy to add streetsigns, readable newspapers or even interactive comput
 
 ## **Whos it for?**
 - LibGDX users working on 3d games or apps
-- GWT users looking to make 3d games using a familiar syntex to what they are used too
+- GWT users looking to make 3d games using a familiar syntax to what they are used too
+- Or people who want to make use of GWTishs text shader, or AnimatedModelInstance systems separately. 
 
-## Whoes it not for?
+## Whoes it _not _for?
 - LibGDX users working on 2d games, or games where all the text is over the 3d, would be better of using Scene2D built into gdx
 (ie, if Occusions arnt a concern)
 
