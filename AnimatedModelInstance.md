@@ -23,7 +23,7 @@ gets all attachments and child attachments
 
 Method to find the axis-angle between this AnimatableModelInstances and another relative to the xAxis (1,0,0)
  
-**Quaternion getAngleTo(IsAnimatableModelInstance target, com.badlogic.gdx.math.Vector3 Axis) **
+**Quaternion getAngleTo(IsAnimatableModelInstance target, com.badlogic.gdx.math.Vector3 Axis)**
 
 Method to find the axis-angle between this AnimatableModelInstances and another relative to the xAxis.
  
@@ -43,34 +43,24 @@ Note; Gets the center position of the bounding box if it was unscaled, you need 
 **Vector3 getCenterOfBoundingBoxScaled()**
 Note; Gets the center position of the bounding box if it was scaled but not positioned, you need to multiply by the position to get the center on the stage
  
-com.badlogic.gdx.math.Vector3 getCenterOnStage() 
+**Vector3 getCenterOnStage()** 
 = getCenterOfBoundingBox() * position matrix
  
-float getHeight() 
+**float getHeight()** 
 returns unscaled total height, based on a bounding box
 
 
 **getName()** 
 To help debugging you can optionally give objects a name
  
-IsAnimatableModelInstance getParentObject() 
+**IsAnimatableModelInstance getParentObject()** 
 If this object has a parent, what is it?
-  
-float getScaledHeight() 
-returns scaled height
- 
-float getScaledWidth() 
-returns scaled width
- 
-PosRotScale getTransform()  
-float getWidth() 
-returns unscaled total width, based on a bounding box
- 
+   
 boolean hasAttachment(AnimatableModelInstance object)  
-void hide() 
+**void hide()**
 hides it by removing it from the render lists
  
-void hide(boolean setlocalVisibility) 
+**void hide(boolean setlocalVisibility)** 
 There should be a internal boolean to determine if this object "should be" visible.
  If there is no parent object, this object reflects if this object is visible or not.
  If there is a parent object, and "inherit visibility" is turned on, then both this localvisibility AND the parents
@@ -78,10 +68,6 @@ There should be a internal boolean to determine if this object "should be" visib
 
  Thus normally when deliberately hiding/showing a object you also want to set the local visiblity variable.
  
-void inheritTransform(PosRotScale newState)  
-boolean isInheriteingVisibility()  
-boolean isOverlay() 
-If this is set to render in the overlay list
  
 boolean isVisible() 
 Determains if this object is visible or not.
