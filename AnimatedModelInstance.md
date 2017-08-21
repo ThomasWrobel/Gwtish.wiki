@@ -36,13 +36,7 @@ gets all the direct attachments
 **PosRotScale getAttachmentsPoint(IsAnimatableModelInstance object)**
 
 Returns the displacement specification of the specified object from this one. (the posrotscale set during attach this)
- 
-**Vector3 getCenterOfBoundingBox()** 
-Note; Gets the center position of the bounding box if it was unscaled, you need to multiply by the position to get the center on the stage
- 
-**Vector3 getCenterOfBoundingBoxScaled()**
-Note; Gets the center position of the bounding box if it was scaled but not positioned, you need to multiply by the position to get the center on the stage
- 
+
 **getName()** 
 To help debugging you can optionally give objects a name
  
@@ -58,7 +52,7 @@ There should be a internal boolean to determine if this object "should be" visib
  If there is a parent object, and "inherit visibility" is turned on, then both this localvisibility AND the parents
  actual visibility have to be true in order for this object to display.
 
- Thus normally when deliberately hiding/showing a object you also want to set the local visiblity variable.
+ Thus normally when deliberately hiding/showing a object you also want to set the local visibility variable.
  
  
 **boolean isVisible()** 
@@ -67,7 +61,7 @@ Determains if this object is visible or not.
 **void lookAt(IsAnimatableModelInstance target)** 
 Sets this model to "lookat" the target models vector3 location by aligning this models xAxis(1,0,0) to point at the target
  
-**void lookAt(IsAnimatableModelInstance target, com.badlogic.gdx.math.Vector3 Axis)** 
+**void lookAt(IsAnimatableModelInstance target, Vector3 Axis)** 
 Sets this model to lookat the target models vector3 location
  
 **void lookAt(Vector3 target, Vector3 Axis)** 
@@ -82,20 +76,21 @@ Adds it to the hitable list.
 **void setInheritedVisibility(boolean inheritVisibility)** 
 sets the visibility to be inherited from any parent object.
  
-void setToPosition(com.badlogic.gdx.math.Vector3 vector3) 
+**void setToPosition(Vector3 vector3)** 
 Convince to quickly set the position.
  
-void setToRotation(com.badlogic.gdx.math.Quaternion angle) 
+**void setToRotation(Quaternion angle)** 
 Convince to quickly set the rotation.
  
-void setToScale(com.badlogic.gdx.math.Vector3 scale) 
+**void setToScale(Vector3 scale)** 
 Sets the transform of this meshobject to a certain scale It will also scale all things attached to this, if they have been set to inherit the scale, as well as scaling their relative displacement so they remain attached to the same place
  
-void setTransform(PosRotScale newState)  
-void show() 
+**void setTransform(PosRotScale newState)**  
+
+**void show()** 
 Shows it by adding it to the render lists.
  
-void show(boolean setlocalVisibility) 
+**void show(boolean setlocalVisibility)** 
 There should be a internal boolean to determine if this object "should be" visible.
  If there is no parent object, this object reflects if this object is visible or not.
  If there is a parent object, and "inherit visibility" is turned on, then both this localvisibility AND the parents
@@ -103,9 +98,11 @@ There should be a internal boolean to determine if this object "should be" visib
 
  Thus normally when deliberately hiding/showing a object you also want to set the local visiblity variable.
  
-void sycnTransform() 
+**void sycnTransform()** 
 should be called after ANY set of change to its transState before it will be reflected in the model visually
  
+***
+
 
 
  
