@@ -1,31 +1,29 @@
-AnimatedModelInstance
+## AnimatedModelInstance
 
 Aside from easily animating position,rotation and scale, this class also adds "lookAt" abilities, positioning objects relative to eachother, and showing/hiding them by automatically adding/removing them from the render list in model management.
+It also enables optional interaction on objects.
+
 @author Tom on the excellent and helpful advice of Xoppa
 
 All widgets in GWTish ultimately extend this, but its also a useful to use for any dynamic objects in your scene.
 
-Selective details copied from jardoc:
+***
+
+### Selective method details copied from jardoc:
 
 void attachThis(IsAnimatableModelInstance objectToAttach, PosRotScale displacement) 
 Lets you stick one object to another.
  
-void fireClick() 
-fired after the touchup event provided the object was previously toucheddown on
- 
-void fireDragStart()  
-void fireTouchDown()  
-void fireTouchUp()  
-java.util.Set<IsAnimatableModelInstance> getAllAttachments() 
+Set<IsAnimatableModelInstance> getAllAttachments() 
 gets all attachments and child attachments
  
-com.badlogic.gdx.math.Quaternion getAngleTo(IsAnimatableModelInstance target) 
+Quaternion getAngleTo(IsAnimatableModelInstance target) 
 Method to find the axis-angle between this AnimatableModelInstances and another relative to the xAxis (1,0,0)
  
-com.badlogic.gdx.math.Quaternion getAngleTo(IsAnimatableModelInstance target, com.badlogic.gdx.math.Vector3 Axis) 
+Quaternion getAngleTo(IsAnimatableModelInstance target, com.badlogic.gdx.math.Vector3 Axis) 
 Method to find the axis-angle between this AnimatableModelInstances and another relative to the xAxis.
  
-com.badlogic.gdx.math.Quaternion getAngleTo(com.badlogic.gdx.math.Vector3 target, com.badlogic.gdx.math.Vector3 Axis)  
+Quaternion getAngleTo(com.badlogic.gdx.math.Vector3 target, com.badlogic.gdx.math.Vector3 Axis)  
 java.util.Set<IsAnimatableModelInstance> getAttachments() 
 gets all the direct attachments
  
