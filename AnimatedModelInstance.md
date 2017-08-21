@@ -13,19 +13,19 @@ You should probably also look at the PosRotScale class, which simply stores posi
 
 **void attachThis(IsAnimatableModelInstance objectToAttach, PosRotScale displacement)**
 
-Lets you stick one object to another.
+Lets you stick one object to another. The object stuck will then inherit rotation/position automatically as if physically attached.
  
-**Set<IsAnimatableModelInstance> getAllAttachments() **
+**Set<IsAnimatableModelInstance> getAllAttachments()**
 gets all attachments and child attachments
  
-**Quaternion getAngleTo(IsAnimatableModelInstance target) **
+**Quaternion getAngleTo(IsAnimatableModelInstance target)**
 Method to find the axis-angle between this AnimatableModelInstances and another relative to the xAxis (1,0,0)
  
 **Quaternion getAngleTo(IsAnimatableModelInstance target, com.badlogic.gdx.math.Vector3 Axis) **
 Method to find the axis-angle between this AnimatableModelInstances and another relative to the xAxis.
  
-Quaternion getAngleTo(com.badlogic.gdx.math.Vector3 target, com.badlogic.gdx.math.Vector3 Axis)  
-java.util.Set<IsAnimatableModelInstance> getAttachments() 
+**Quaternion getAngleTo(com.badlogic.gdx.math.Vector3 target, com.badlogic.gdx.math.Vector3 Axis)  **
+**java.util.Set<IsAnimatableModelInstance> getAttachments()**
 gets all the direct attachments
  
 PosRotScale getAttachmentsPoint(AnimatableModelInstance object)  
