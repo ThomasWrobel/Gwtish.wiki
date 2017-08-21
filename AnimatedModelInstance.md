@@ -16,26 +16,31 @@ You should probably also look at the PosRotScale class, which simply stores posi
 Lets you stick one object to another. The object stuck will then inherit rotation/position automatically as if physically attached.
  
 **Set<IsAnimatableModelInstance> getAllAttachments()**
+
 gets all attachments and child attachments
  
 **Quaternion getAngleTo(IsAnimatableModelInstance target)**
+
 Method to find the axis-angle between this AnimatableModelInstances and another relative to the xAxis (1,0,0)
  
 **Quaternion getAngleTo(IsAnimatableModelInstance target, com.badlogic.gdx.math.Vector3 Axis) **
+
 Method to find the axis-angle between this AnimatableModelInstances and another relative to the xAxis.
  
-**Quaternion getAngleTo(com.badlogic.gdx.math.Vector3 target, com.badlogic.gdx.math.Vector3 Axis)  **
+**Quaternion getAngleTo(com.badlogic.gdx.math.Vector3 target, com.badlogic.gdx.math.Vector3 Axis)**
 **java.util.Set<IsAnimatableModelInstance> getAttachments()**
+
 gets all the direct attachments
  
-PosRotScale getAttachmentsPoint(AnimatableModelInstance object)  
-PosRotScale getAttachmentsPoint(IsAnimatableModelInstance object) 
-Note; returns the displacement specification of the specified object from this one.
+**PosRotScale getAttachmentsPoint(AnimatableModelInstance object)**
+**PosRotScale getAttachmentsPoint(IsAnimatableModelInstance object)**
+
+Returns the displacement specification of the specified object from this one. (the posrotscale set during attach this)
  
-com.badlogic.gdx.math.Vector3 getCenterOfBoundingBox() 
+**Vector3 getCenterOfBoundingBox()** 
 Note; Gets the center position of the bounding box if it was unscaled, you need to multiply by the position to get the center on the stage
  
-com.badlogic.gdx.math.Vector3 getCenterOfBoundingBoxScaled() 
+**Vector3 getCenterOfBoundingBoxScaled()**
 Note; Gets the center position of the bounding box if it was scaled but not positioned, you need to multiply by the position to get the center on the stage
  
 com.badlogic.gdx.math.Vector3 getCenterOnStage() 
@@ -43,26 +48,14 @@ com.badlogic.gdx.math.Vector3 getCenterOnStage()
  
 float getHeight() 
 returns unscaled total height, based on a bounding box
- 
-objectInteractionType getInteractionType() 
-does this object block whats behind it?
- 
-float getLastHitsRange()  
-com.badlogic.gdx.math.collision.BoundingBox getLocalBoundingBox()  
-com.badlogic.gdx.math.collision.BoundingBox getLocalCollisionBox()  
-com.badlogic.gdx.math.collision.BoundingBox getLocalCollisionBox(boolean onceOnly)  
-com.badlogic.gdx.math.Matrix4 getMatrixTransform() 
-try to avoid using this, use the transState to update/change things then sync to reflect them in the instance.
- 
-java.lang.String getName() 
+
+
+**getName()** 
 To help debugging you can optionally give objects a name
  
 IsAnimatableModelInstance getParentObject() 
 If this object has a parent, what is it?
- 
-com.badlogic.gdx.math.Vector3 getPivotsDisplacementFromCenterOfBoundingBox() 
-the position of the pivot relative to the bounding box center
- 
+  
 float getScaledHeight() 
 returns scaled height
  
