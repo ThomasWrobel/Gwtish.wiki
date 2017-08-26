@@ -17,11 +17,13 @@ Makes it easy to add streetsigns, readable newspapers or even interactive comput
 - Using Scene2d and converting to a texture via a frame buffer:
 
    _Pros:_  use more mature built in system, very flexible if you put the work in.
+
    _Cons:_  More processing needed at runtime. Harder to setup. Resolution issues.
 
 - Using static prebuilt textures:
 
-   _Pros:_  Most simple,No libs needed, any tyle you can draw
+   _Pros:_  Most simple,No libs needed, any tyle you can draw.
+
    _Cons:_  Time taking to update. More space used. Pain to do multiple languages. Looks bad upclose unless very high res.
 
 
