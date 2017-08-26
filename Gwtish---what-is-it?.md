@@ -7,14 +7,19 @@ Makes it easy to add streetsigns, readable newspapers or even interactive comput
 - GWT users looking to make 3d games using a familiar syntax to what they are used too
 - Or people who want to make use of GWTishs text shader, or [AnimatedModelInstance](https://github.com/ThomasWrobel/Gwtish/wiki/AnimatedModelInstance) systems separately. 
 
-## Whoes it _not _for?
+## Whoes it _not_  for?
 - LibGDX users working on 2d games, or games where all the text is over the 3d, would be better of using Scene2D built into gdx
-(ie, if Occusions arnt a concern)
+(ie, if Occlusions arnt a concern)
 
 ## **Pros/Cons of alternatives;**
 - GWTish is likely slower then other options, and likely still has bugs.
 - Using Scene2d and converting to a texture via a frame buffer:
+  + use more mature built in system, very flexible if you put the work in.
+  - More processing needed at runtime. Harder to setup. Resolution issues.
 - Using static prebuilt textures:
+  +Most simple,No libs needed, any tyle you can draw
+  -Time taking to update. More space used. Pain to do multiple languages. Looks bad upclose unless very high res.
+
 
 ## **GWTish strengths:**
 
