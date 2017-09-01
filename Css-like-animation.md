@@ -9,10 +9,14 @@ For example:
     Label examplelab = new Label("Hello World");
 
     examplelab.getStyle().addTransitionState(StyleParam.color,0.0f,Color.RED);
-  examplelab.getStyle().addTransitionState(StyleParam.color,0.2f,Color.ORANGE);
-  examplelab.getStyle().addTransitionState(StyleParam.color,0.4f,Color.YELLOW);
-  examplelab.getStyle().addTransitionState(StyleParam.color,0.6f,Color.GREEN);
-  examplelab.getStyle().addTransitionState(StyleParam.color,0.8f,Color.BLUE);
-  examplelab.getStyle().addTransitionState(StyleParam.color,0.9f,Color.PURPLE);
-  //set transition time
-  examplelab.getStyle().setTransitionLength(5000);
+    examplelab.getStyle().addTransitionState(StyleParam.color,0.2f,Color.ORANGE);
+    examplelab.getStyle().addTransitionState(StyleParam.color,0.4f,Color.YELLOW);
+    examplelab.getStyle().addTransitionState(StyleParam.color,0.6f,Color.GREEN);
+    examplelab.getStyle().addTransitionState(StyleParam.color,0.8f,Color.BLUE);
+    examplelab.getStyle().addTransitionState(StyleParam.color,0.9f,Color.PURPLE);
+    //set transition time
+    examplelab.getStyle().setTransitionLength(5000);
+
+
+Style Parameters currently animatible:
+
