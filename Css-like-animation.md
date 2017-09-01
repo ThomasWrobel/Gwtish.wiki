@@ -6,9 +6,9 @@ Where the first param is the type of state, the second is when that state should
 
 For example:
 
-  Label examplelab = new Label("Hello World");
+    Label examplelab = new Label("Hello World");
 
-  examplelab.getStyle().addTransitionState(StyleParam.color,0.0f,Color.RED);
+    examplelab.getStyle().addTransitionState(StyleParam.color,0.0f,Color.RED);
   examplelab.getStyle().addTransitionState(StyleParam.color,0.2f,Color.ORANGE);
   examplelab.getStyle().addTransitionState(StyleParam.color,0.4f,Color.YELLOW);
   examplelab.getStyle().addTransitionState(StyleParam.color,0.6f,Color.GREEN);
