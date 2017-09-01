@@ -21,4 +21,26 @@ For example:
 
 
 Style Parameters currently animatible:
+		
+                color,
+		backcolor,
+		glowSize,
+		glowColour,
+		shadowColour,
+		shadowXDisplacement,
+		shadowYDisplacement,
+		borderColor,
+		borderWidth,
+		borderRadius,
+		brightnessFilter,
+		contrastFilter,
+		hueFilter,
+		saturationFilter,
+		valueFilter,
+		translate,		
+		rotate,			
+		scale.
+
+
+Note: Text effects like color or shadow will obviously only work on widgets with text.
 
