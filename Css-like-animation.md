@@ -1,7 +1,9 @@
 As well as normal static styleing, all widgets can have animated css-ish effects applied.
 To do this you need to specify two or more states to animate between. 
+
 The format for this is as follows; 
 .addTransitionState(StyleParam.color,0.0f,Color.RED);
+
 Where the first param is the type of state, the second is when that state should happen (0.0 = start of animation, 1.0=end), and the last param is the value of the state your setting at that time.
 
 For example:
