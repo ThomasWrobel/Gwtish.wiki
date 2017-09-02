@@ -30,12 +30,14 @@ Makes it easy to add streetsigns, readable newspapers or even interactive comput
 ## **GWTish strengths:**
 
 - Quickly add text to your game
+
 `    Label examplelab = new Label("Hello World");`		
 
 - These objects are model instances ready to use
+
 `    examplelab.setToPosition(new Vector3(550,-50,0));`
 
-- Text looks good upclose thanks to a Distance Field Shader
+- Text looks good upclose thanks to [Valves Distance Field Shader method](http://www.valvesoftware.com/publications/2007/SIGGRAPH2007_AlphaTestedMagnification.pdf)
 
 - Change text whenever you like easily;
 
