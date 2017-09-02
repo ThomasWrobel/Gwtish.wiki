@@ -65,9 +65,3 @@ Makes it easy to add streetsigns, readable newspapers or even interactive comput
     
 - Build complex layouts using various panels;
 
-(recently split from my meshexplorer project, so details are still there for now)
-
-see;
-https://github.com/ThomasWrobel/MeshExplorerGDX/wiki/Gwtish-widget-examples
-
-
