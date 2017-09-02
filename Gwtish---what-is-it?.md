@@ -65,3 +65,29 @@ Makes it easy to add streetsigns, readable newspapers or even interactive comput
     
 - Build complex layouts using various panels;
 
+                 VerticalPanel overallFrame = new VerticalPanel();
+                 HorizontalPanel dateandprice = new HorizontalPanel();
+
+		Label price = new Label("$1.49");
+		Label spacer = new Label(" ~~ ");		
+		Label date = new Label("16th Oct");
+
+		final Label headline = new Label("Headline",35);
+		final Label subheadline = new Label("subheadline",35);
+		HorizontalPanel horizontalFrame = new HorizontalPanel();
+		Label randomtext1 = new Label("Story text 1 in left column under headline",14);
+
+		VerticalPanel rightPanelFrame = new VerticalPanel();
+		Image npimage =new Image ("badlogic.jpg");
+		npimage.setSizeAs(12, 12);
+
+		Label randomtext2 = new Label("Text under image",14);
+		//layout
+		dateandprice.add(price,spacer,date);
+		horizontalFrame.setCellVerticalAlignment(rightPanelFrame, VerticalAlignment.Top);
+
+		overallFrame.add(dateandprice,headline,subheadline,horizontalFrame);
+		horizontalFrame.add(randomtext1,rightPanelFrame);
+		rightPanelFrame.add(npimage,randomtext2);
+
+
